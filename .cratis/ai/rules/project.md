@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # Workshops — project context
 
 Hands-on workshop material for building event-sourced applications with
