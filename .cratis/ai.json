@@ -10,7 +10,8 @@
   ],
   "profiles": [
     "cratis/documentation",
-    "cratis/engineering/core"
+    "cratis/engineering/core",
+    "cratis/direct"
   ],
   "languages": [
     "csharp",
